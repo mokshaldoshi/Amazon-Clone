@@ -19,6 +19,11 @@ This project is a clone of Amazon's website interface. It aims to recreate the l
 - CSS3
 - JavaScript
 
+## 📸 Screenshots
+
+<img width="1901" height="1040" alt="Screenshot 2026-11-15 212903" src="https://github.com/user-attachments/assets/547d12bf-9799-4c1f-a8f1-c2f8f7508060" />
+
+
 ## 💻 Getting Started
 
 Follow these steps to run the project locally.
@@ -26,7 +31,7 @@ Follow these steps to run the project locally.
 1. Clone the repository:
 
    ```bash
-   git clone "https://github.com/mokshaldoshi/Amazon-Clone-"
+   git clone https://github.com/mokshaldoshi/Amazon-Clone-
    ```
 
 2. Navigate to the project folder:
